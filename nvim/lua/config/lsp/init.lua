@@ -1,1 +1,1 @@
-vim.lsp.enable({ 'ts', 'lua', 'c', 'pyright' })
+vim.lsp.enable({ 'ts', 'lua', 'c', 'pyright', 'java' })
