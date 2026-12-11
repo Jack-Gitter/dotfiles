@@ -10,6 +10,9 @@ code.setup({
 	terminal = {
 		split_width_percentage = .3,
 	},
+	diff_opts = {
+		auto_resize_terminal = false,
+	},
 	cmd = {
 		'ClaudeCode',
 		'ClaudeCodeFocus',
