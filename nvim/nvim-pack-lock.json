@@ -3,6 +3,10 @@
     "blink": {
       "version": "'v1.7.0'"
     },
+    "claudecode.nvim": {
+      "rev": "591e2c8",
+      "src": "https://github.com/coder/claudecode.nvim"
+    },
     "codecomanion.nvim": {
       "rev": "4b3f17b",
       "src": "https://www.github.com/olimorris/codecompanion.nvim",
